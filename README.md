@@ -8,7 +8,7 @@
 
 ## 📊 In numbers
 
-- 📱 **25+ apps** I built or led are live on Google Play / App Store
+- 📱 **20+ apps** I built or led are live on Google Play / App Store
 - 💬 A **WhatsApp API platform** I engineered: **10M+ messages** delivered, **320+ concurrent sessions**, **250+ active business users**
 - 📦 **8 open-source packages** on pub.dev & npm
 
